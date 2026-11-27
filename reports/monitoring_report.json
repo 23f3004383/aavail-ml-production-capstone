@@ -1,0 +1,213 @@
+{
+  "performance": [
+    {
+      "country": "all",
+      "model_name": "gradient_boosting",
+      "train_holdout_rmse": 899.375760709807,
+      "production_rmse": 4755.459982292773,
+      "production_mape": 11.485145301385785,
+      "rmse_ratio": 5.287511838811022,
+      "needs_retraining": true
+    },
+    {
+      "country": "eire",
+      "model_name": "linear_regression",
+      "train_holdout_rmse": 288.7742210881448,
+      "production_rmse": 261.3702808486574,
+      "production_mape": 21.227601793021943,
+      "rmse_ratio": 0.905102539498764,
+      "needs_retraining": false
+    },
+    {
+      "country": "france",
+      "model_name": "linear_regression",
+      "train_holdout_rmse": 180.99023477933974,
+      "production_rmse": 172.24533718035696,
+      "production_mape": 23.83691189116486,
+      "rmse_ratio": 0.9516830418522612,
+      "needs_retraining": false
+    },
+    {
+      "country": "germany",
+      "model_name": "linear_regression",
+      "train_holdout_rmse": 141.17030357568194,
+      "production_rmse": 147.70674597430164,
+      "production_mape": 21.981358856242338,
+      "rmse_ratio": 1.0463018229263457,
+      "needs_retraining": false
+    },
+    {
+      "country": "hong_kong",
+      "model_name": "baseline",
+      "train_holdout_rmse": 102.42846678262536,
+      "production_rmse": 180.28576829277839,
+      "production_mape": 45.89371042133506,
+      "rmse_ratio": 1.7601139014936396,
+      "needs_retraining": true
+    },
+    {
+      "country": "netherlands",
+      "model_name": "linear_regression",
+      "train_holdout_rmse": 78.4929605414814,
+      "production_rmse": 72.2854688423803,
+      "production_mape": 52.35593786578636,
+      "rmse_ratio": 0.9209165808465002,
+      "needs_retraining": false
+    },
+    {
+      "country": "norway",
+      "model_name": "baseline",
+      "train_holdout_rmse": 200.63523606851209,
+      "production_rmse": 214.34449619131126,
+      "production_mape": 32.192962847980304,
+      "rmse_ratio": 1.0683292745154584,
+      "needs_retraining": false
+    },
+    {
+      "country": "portugal",
+      "model_name": "baseline",
+      "train_holdout_rmse": 118.22227472032858,
+      "production_rmse": 81.68330802433003,
+      "production_mape": 30.831455991653968,
+      "rmse_ratio": 0.6909299302315354,
+      "needs_retraining": false
+    },
+    {
+      "country": "singapore",
+      "model_name": "linear_regression",
+      "train_holdout_rmse": 87.06293670218645,
+      "production_rmse": 179.24933092500785,
+      "production_mape": 30.502939188033572,
+      "rmse_ratio": 2.0588477452599676,
+      "needs_retraining": true
+    },
+    {
+      "country": "spain",
+      "model_name": "baseline",
+      "train_holdout_rmse": 97.10026897066221,
+      "production_rmse": 150.46184489018333,
+      "production_mape": 41.9651040681808,
+      "rmse_ratio": 1.5495512678306147,
+      "needs_retraining": true
+    },
+    {
+      "country": "united_kingdom",
+      "model_name": "gradient_boosting",
+      "train_holdout_rmse": 999.3322296231792,
+      "production_rmse": 4284.137749697607,
+      "production_mape": 12.876290907210125,
+      "rmse_ratio": 4.287000481624653,
+      "needs_retraining": true
+    }
+  ],
+  "drift": {
+    "all": {
+      "outlier_rate": 0.25203252032520324,
+      "wasserstein_X": 0.7852680987074736,
+      "wasserstein_X_threshold": 0.18852157784148327,
+      "wasserstein_y": 4666.106177322529,
+      "wasserstein_y_threshold": 671.4161441368918,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "eire": {
+      "outlier_rate": 0.032520325203252036,
+      "wasserstein_X": 0.5532607081971067,
+      "wasserstein_X_threshold": 0.1817704380854359,
+      "wasserstein_y": 152.3276614471824,
+      "wasserstein_y_threshold": 47.925584537658004,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "france": {
+      "outlier_rate": 0.1951219512195122,
+      "wasserstein_X": 1.0433601189024277,
+      "wasserstein_X_threshold": 0.1674798227276825,
+      "wasserstein_y": 152.77809285924187,
+      "wasserstein_y_threshold": 28.058021651878455,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "germany": {
+      "outlier_rate": 0.0975609756097561,
+      "wasserstein_X": 0.5406603534604051,
+      "wasserstein_X_threshold": 0.16894841816716974,
+      "wasserstein_y": 36.51721744119335,
+      "wasserstein_y_threshold": 32.2892932221497,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "hong_kong": {
+      "outlier_rate": 0.016260162601626018,
+      "wasserstein_X": 0.49567553079992116,
+      "wasserstein_X_threshold": 0.15594652159902064,
+      "wasserstein_y": 47.51781747197851,
+      "wasserstein_y_threshold": 29.12589126209271,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "netherlands": {
+      "outlier_rate": 0.13821138211382114,
+      "wasserstein_X": 0.6223946646004636,
+      "wasserstein_X_threshold": 0.17708345748292537,
+      "wasserstein_y": 34.964828232791795,
+      "wasserstein_y_threshold": 18.415006825330888,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "norway": {
+      "outlier_rate": 0.04065040650406504,
+      "wasserstein_X": 0.8413924630799391,
+      "wasserstein_X_threshold": 0.17232260734741287,
+      "wasserstein_y": 97.34496550662581,
+      "wasserstein_y_threshold": 34.7204117492136,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "portugal": {
+      "outlier_rate": 0.2845528455284553,
+      "wasserstein_X": 0.5294616778728886,
+      "wasserstein_X_threshold": 0.16594446533959245,
+      "wasserstein_y": 31.88109091417937,
+      "wasserstein_y_threshold": 17.393053938661055,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "singapore": {
+      "outlier_rate": 0.18699186991869918,
+      "wasserstein_X": 0.7847140394329652,
+      "wasserstein_X_threshold": 0.1722553405375953,
+      "wasserstein_y": 120.88858290304077,
+      "wasserstein_y_threshold": 20.182544935901237,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "spain": {
+      "outlier_rate": 0.18699186991869918,
+      "wasserstein_X": 0.5204653980639672,
+      "wasserstein_X_threshold": 0.18853262020128256,
+      "wasserstein_y": 29.085987434056772,
+      "wasserstein_y_threshold": 20.872341285091103,
+      "feature_drift": true,
+      "target_drift": true
+    },
+    "united_kingdom": {
+      "outlier_rate": 0.2682926829268293,
+      "wasserstein_X": 0.7868329882677144,
+      "wasserstein_X_threshold": 0.19801131287981968,
+      "wasserstein_y": 3868.98179869303,
+      "wasserstein_y_threshold": 589.9174636031813,
+      "feature_drift": true,
+      "target_drift": true
+    }
+  },
+  "logs": {
+    "predictions": 2,
+    "trainings": 11,
+    "predictions_by_country": {
+      "all": 1,
+      "united_kingdom": 1
+    }
+  },
+  "degradation_threshold": 1.5
+}
